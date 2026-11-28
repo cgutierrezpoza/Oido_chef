@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Producción de cocina · Cuarto frío, caliente y pastelería</title>
+<meta name="description" content="Actividad de producción de la brigada: reseña, organigrama, fichas técnicas con tiempos y compromiso Oído Chef.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFDCCB'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle'%3E👨‍🍳%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<style>:root{--cream:#FFF9F2;--paper:#fff;--ink:#3D3550;--ink-soft:#6E6680;--line:#EDE6F2;--mint:#CFEFE3;--peach:#FFDCCB;--sky:#D4EAFA;--rose:#FBDDE4;--lav:#E7DFFA;--butter:#FFF0B5;--accent:#2F7F62;--display:"Fraunces",Georgia,serif;--body:"DM Sans",system-ui,sans-serif;--r:22px;--shadow:0 10px 30px -14px rgba(61,53,80,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;margin:0 0 .4em}
+a{color:inherit}.wrap{width:min(1180px,92vw);margin:0 auto}
+.muted{color:var(--ink-soft)}.small{font-size:.88rem}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,249,242,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{font-family:var(--display);font-weight:700;font-size:1.25rem;text-decoration:none;display:flex;gap:10px;align-items:center}
+.brand span{width:36px;height:36px;border-radius:12px;background:var(--peach);display:grid;place-items:center}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;padding:.45em .9em;border-radius:999px;font-weight:600;font-size:.92rem;color:var(--ink-soft)}
+.nav nav a:hover{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+.nav nav a[href="#oido-chef"]{background:var(--ink);color:#fff}
+.hero{padding:60px 0 40px;background:radial-gradient(circle at 85% 20%,var(--rose) 0,transparent 40%),radial-gradient(circle at 10% 90%,var(--mint) 0,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.hero h1 em{font-style:italic;color:#B2502C}.hero h1 em:first-of-type{color:#2F6FA8}
+.lead{font-size:1.15rem;color:var(--ink-soft);max-width:36em}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0}
+.stats b{display:block;font-family:var(--display);font-size:2rem}.stats span{font-size:.85rem;color:var(--ink-soft)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5em;border:0;cursor:pointer;font:700 1rem var(--body);padding:.85em 1.5em;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.soft{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+.hero-art{position:relative;height:420px}
+.hero-art a{position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px -20px rgba(61,53,80,.45);border:6px solid #fff;background:#fff}
+.hero-art img,.hero-art .ph{width:100%;height:100%;object-fit:cover}
+.hero-art .h0{width:58%;height:62%;left:0;top:6%;transform:rotate(-4deg)}
+.hero-art .h1{width:52%;height:52%;right:0;top:0;transform:rotate(5deg)}
+.hero-art .h2{width:50%;height:50%;right:12%;bottom:0;transform:rotate(-2deg)}
+.ph{display:grid;place-items:center;font-size:4rem;background:var(--butter);min-height:100%}
+.section{padding:70px 0}.section.alt{background:#fff}
+.head{max-width:720px;margin-bottom:30px}.head h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}.head p{color:var(--ink-soft)}
+.card{background:var(--paper);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.resena-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}
+.prose p{margin:0 0 1em}.cta-line{background:var(--butter);padding:12px 16px;border-radius:14px;margin:0!important}
+.timeline{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.tl-row{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center;text-decoration:none}
+.tl-name b{display:block;font-size:.92rem}.tl-name small{display:block;font-size:.75rem;color:var(--ink-soft);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-bar{display:flex;align-items:center;height:26px;background:var(--cream);border-radius:8px;position:relative;overflow:hidden}
+.tl-bar i{display:block;height:100%}.tl-bar i.m{border:2px dashed;border-left:0;opacity:.7;border-radius:0 8px 8px 0}
+.tl-bar em{position:absolute;right:8px;font-style:normal;font-weight:800;font-size:.8rem}
+.org{display:flex;flex-direction:column;align-items:center}
+.org-box{text-align:center;padding:18px 34px;border-radius:20px;box-shadow:var(--shadow);min-width:280px}
+.org-box small{display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem}
+.org-box b{font-family:var(--display);font-size:1.5rem;display:block}.org-box span{font-size:.85rem;opacity:.8}
+.org-box.chef{background:var(--ink);color:#fff}.org-box.sub{background:var(--butter);color:#7A5B00}
+.org-v{width:2px;height:30px;background:var(--line)}
+.org-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;width:100%;position:relative;padding-top:30px;border-top:2px solid var(--line)}
+.org-col{display:flex;flex-direction:column;gap:12px;position:relative}
+.org-link{position:absolute;top:-30px;left:50%;width:2px;height:30px;background:var(--line)}
+.org-room{border-radius:18px;padding:16px 18px;text-align:center}
+.org-room .ico{font-size:1.6rem;display:block}.org-room b{font-family:var(--display);font-size:1.3rem;display:block}.org-room small{font-size:.85rem}
+.org-members{display:flex;flex-direction:column;gap:10px}
+.member{display:flex;gap:12px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:12px 14px;text-decoration:none;transition:.2s}
+.member:hover{transform:translateY(-2px);box-shadow:var(--shadow);background:#fff}
+.avatar{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:800;flex:0 0 auto}
+.member b{display:block}.member small{display:block;font-size:.8rem;color:var(--ink-soft);line-height:1.3}.member small.t{font-weight:700;color:var(--ink)}
+.courses{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.course{background:#fff;border-radius:20px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.course small{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;color:var(--accent)}
+.course a{text-decoration:none;font-family:var(--display);font-size:1.05rem;display:flex;gap:8px;line-height:1.25}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{border:0;cursor:pointer;font:700 .95rem var(--body);padding:.6em 1.2em;border-radius:999px;background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+.tab.on{background:var(--ink);color:#fff}
+.ficha{background:#fff;border-radius:28px;box-shadow:var(--shadow);overflow:hidden;margin-bottom:34px;scroll-margin-top:80px;border-top:8px solid var(--fg)}
+.ficha.hide{display:none}
+.f-head{display:grid;grid-template-columns:400px 1fr;background:var(--bg)}
+.f-img{position:relative;min-height:300px}
+.f-photo{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.credit{position:absolute;left:10px;bottom:10px;right:10px;font-size:.72rem;background:rgba(255,255,255,.88);padding:4px 10px;border-radius:999px;text-decoration:none;width:fit-content}
+.f-info{padding:28px 32px}
+.badge{display:inline-block;background:#fff;color:var(--fg);font-weight:800;font-size:.8rem;padding:.3em .9em;border-radius:999px}
+.f-info h3{font-size:clamp(1.6rem,3vw,2.2rem);margin-top:10px}
+.arg{margin:.2em 0;font-size:.95rem}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.facts div{background:rgba(255,255,255,.75);border-radius:14px;padding:10px 12px}
+.facts small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--fg)}
+.facts b{display:block;font-size:1rem;line-height:1.25}.facts em{display:block;font-style:normal;font-size:.75rem;color:var(--ink-soft)}
+.facts .time{background:var(--fg);color:#fff}.facts .time small,.facts .time em{color:rgba(255,255,255,.85)}
+.f-body{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:30px 32px}
+.f-body h4{font-size:1.25rem}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th{background:var(--bg);text-align:left;padding:8px 10px;font-size:.8rem}
+td{padding:7px 10px;border-top:1px solid var(--line)}
+td.num,th:nth-child(n+3){text-align:right}td.um{color:var(--ink-soft)}td.tot{font-weight:800}
+tr.grp td{background:var(--cream);font-weight:800;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg)}
+.times{margin-top:20px;background:var(--cream);border-radius:16px;padding:16px 18px}
+.times ul{list-style:none;padding:0;margin:0}
+.times li{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.times li.margin{color:var(--fg);font-weight:700}.times li.sum{border:0;font-size:1.05rem;font-weight:800;padding-top:8px}
+.proc-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.proc-head h4{margin:0}
+.prog{flex:1;min-width:80px;height:8px;background:var(--cream);border-radius:9px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--fg);transition:width .3s}
+.prog-txt{color:var(--ink-soft)}
+.stage{margin-top:16px}
+.stage h4{font-size:1.05rem;display:flex;align-items:center;gap:10px}
+.lt{width:28px;height:28px;border-radius:9px;background:var(--bg);color:var(--fg);display:grid;place-items:center;font-family:var(--body);font-weight:800;font-size:.85rem}
+.stage ol{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.stage label{display:flex;gap:10px;align-items:flex-start;padding:8px 12px;border-radius:12px;cursor:pointer;transition:.2s}
+.stage label:hover{background:var(--cream)}
+.stage input{margin-top:5px;accent-color:var(--fg);width:17px;height:17px;flex:0 0 auto}
+.stage input:checked+span{text-decoration:line-through;color:var(--ink-soft)}
+.notes{margin-top:20px;background:#FFF6DA;border-radius:16px;padding:14px 18px;font-size:.9rem}
+.notes h4{font-size:1rem}.notes ul{margin:0;padding-left:1.2em}
+.oido{background:linear-gradient(180deg,var(--cream),var(--mint))}
+.form{display:flex;flex-direction:column;gap:16px;max-width:760px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:700}
+.form label small{font-weight:400;color:var(--ink-soft)}
+.form input:not([type=radio]):not([type=checkbox]),.form select,.form textarea{font:500 1rem var(--body);padding:.8em 1em;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--accent);background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+fieldset{border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:18px;flex-wrap:wrap}
+legend{font-weight:700;padding:0 6px}
+.form label.radio,.form label.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500}
+.form label.check{background:var(--butter);padding:14px 16px;border-radius:14px;flex-wrap:wrap}
+.form input[type=radio],.form input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent);margin-top:3px}
+.err{color:#B3261E;font-size:.85rem;font-weight:600;min-height:0}.err:empty{display:none}
+.check .err{flex-basis:100%}
+.o-time{background:var(--sky);color:#1F4F7A;border-radius:14px;padding:12px 16px;font-weight:600}
+.ok-msg{color:var(--accent);font-weight:700}
+.foot{background:var(--ink);color:#E9E4F2;padding:36px 0}.foot a{color:#fff}.foot .muted{color:#BDB5CC}
+@media (max-width:980px){.hero .wrap,.resena-grid,.f-head,.f-body{grid-template-columns:1fr}.hero-art{height:320px}.org-cols{grid-template-columns:1fr}.org-link{display:none}.courses{grid-template-columns:repeat(2,1fr)}.facts{grid-template-columns:repeat(2,1fr)}.f-img{min-height:240px}.nav nav a:not([href="#oido-chef"]){display:none}}
+@media (max-width:600px){.row2{grid-template-columns:1fr}.tl-row{grid-template-columns:1fr}.courses{grid-template-columns:1fr}}
+@media print{.nav,.tabs,.oido,.hero-art,.cta{display:none}.ficha{break-inside:avoid;box-shadow:none}.section{padding:20px 0}}
+.form label.check .dec{flex:1}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="#top"><span>👨‍🍳</span>Brigada de cocina</a><nav><a href="#resena">Reseña</a><a href="#organigrama">Organigrama</a><a href="#menu">Menú</a><a href="#recetas">Recetas</a><a href="#oido-chef">Oído Chef</a></nav></div></header>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Escuela de Gastronomía · Duoc UC sede San Andrés Concepción</span>
+      <h1>Producción en <em>cuarto frío</em>, <em>cuarto caliente</em> y pastelería</h1>
+      <p class="lead">Ocho preparaciones, diez integrantes y un mismo servicio. Revisa tu ficha, tu tiempo y confirma con un <b>¡Oído, chef!</b></p>
+      <div class="stats"><div><b>8</b><span>preparaciones</span></div><div><b>10</b><span>integrantes</span></div><div><b>20</b><span>PAX salado y pan</span></div><div><b>12</b><span>PAX postres</span></div></div>
+      <div class="cta"><a class="btn" href="#recetas">Ver las recetas →</a><a class="btn soft" href="#oido-chef">Ir al Oído Chef</a></div>
+    </div>
+    <div class="hero-art"><a href="#caprese" class="h0"><img class="" src="https://commons.wikimedia.org/wiki/Special:FilePath/Insalata%20Caprese%20%28from%20Poznan%29.JPG?width=900" alt="Ensalada Caprese con limoneta (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph ',textContent:'🍅'}))"></a><a href="#salmon" class="h1"><img class="" src="https://commons.wikimedia.org/wiki/Special:FilePath/SalmonFillet.jpg?width=900" alt="Salmón a la plancha (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph ',textContent:'🐟'}))"></a><a href="#mousse" class="h2"><img class="" src="https://commons.wikimedia.org/wiki/Special:FilePath/Andronico%27s%20Strawberry%20Mousse%20%2823406904736%29.jpg?width=900" alt="Mousse de frutilla con cobertura de chocolate (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph ',textContent:'🍓'}))"></a></div>
+  </div>
+</section>
+
+<section class="section" id="resena">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Reseña de la actividad</span><h2>¿Qué vamos a preparar?</h2></div>
+    <div class="resena-grid">
+      <div class="card prose">
+        <p>La brigada producirá un <b>menú completo de ocho preparaciones</b> trabajando en tres puestos: <b>cuarto frío</b>, <b>cuarto caliente</b> y <b>pastelería</b>, bajo la dirección del chef Benjamín Salazar y la subchef Claudia Gutierrez.</p>
+        <p>El cuarto frío prepara dos ensaladas de entrada (Caprese con limoneta y Coleslaw con pollo apanado). El cuarto caliente se encarga del plato de fondo, salmón a la plancha con puré de coliflor al coñac, y de unas lentejas con chorizo español. Pastelería elabora el pan saborizado de tomate, ajo y orégano y los dos postres: mousse de frutilla con chocolate y muffins con frosting de queso crema.</p>
+        <p>Todas las fichas están calculadas para <b>20 PAX en salado y pan · 12 PAX en postres</b>. Cada integrante tiene una preparación a cargo y un <b>tiempo estimado que incluye 10 minutos de margen</b> para imprevistos.</p>
+        <p class="cta-line">Al final de la página, cada integrante debe completar el <a href="#oido-chef"><b>Oído Chef</b></a> y enviar el PDF al chef.</p>
+      </div>
+      <div class="card">
+        <h3>Tiempos por integrante</h3>
+        <p class="muted small">Barra sólida: tiempo de trabajo · barra punteada: 10 min de margen.</p>
+        <div class="timeline"><a class="tl-row" href="#caprese"><span class="tl-name"><b>Mixsi Cona</b><small>Ensalada Caprese con limoneta</small></span><span class="tl-bar"><i style="width:41.9%;background:#2F6FA8"></i><i class="m" style="width:6.5%;border-color:#2F6FA8"></i><em>1 h 15 min</em></span></a><a class="tl-row" href="#coleslaw"><span class="tl-name"><b>Javiera Gonzalez</b><small>Ensalada Coleslaw con pollo apanado</small></span><span class="tl-bar"><i style="width:51.6%;background:#2F6FA8"></i><i class="m" style="width:6.5%;border-color:#2F6FA8"></i><em>1 h 30 min</em></span></a><a class="tl-row" href="#salmon"><span class="tl-name"><b>Tomás Palma</b><small>Salmón a la plancha</small></span><span class="tl-bar"><i style="width:41.9%;background:#B2502C"></i><i class="m" style="width:6.5%;border-color:#B2502C"></i><em>1 h 15 min</em></span></a><a class="tl-row" href="#pure"><span class="tl-name"><b>Marco Heller</b><small>Puré de coliflor al coñac</small></span><span class="tl-bar"><i style="width:45.2%;background:#B2502C"></i><i class="m" style="width:6.5%;border-color:#B2502C"></i><em>1 h 20 min</em></span></a><a class="tl-row" href="#lentejas"><span class="tl-name"><b>Alejandro Segovia</b><small>Lentejas con chorizo español</small></span><span class="tl-bar"><i style="width:64.5%;background:#B2502C"></i><i class="m" style="width:6.5%;border-color:#B2502C"></i><em>1 h 50 min</em></span></a><a class="tl-row" href="#pan"><span class="tl-name"><b>Pía Pascal</b><small>Pan saborizado de tomate, ajo y orégano</small></span><span class="tl-bar"><i style="width:77.4%;background:#A8436A"></i><i class="m" style="width:6.5%;border-color:#A8436A"></i><em>2 h 10 min</em></span></a><a class="tl-row" href="#mousse"><span class="tl-name"><b>Martín Rodríguez</b><small>Mousse de frutilla con cobertura de chocolate</small></span><span class="tl-bar"><i style="width:93.5%;background:#A8436A"></i><i class="m" style="width:6.5%;border-color:#A8436A"></i><em>2 h 35 min</em></span></a><a class="tl-row" href="#muffin"><span class="tl-name"><b>Maite Campos</b><small>Muffin con frosting de queso crema</small></span><span class="tl-bar"><i style="width:61.3%;background:#A8436A"></i><i class="m" style="width:6.5%;border-color:#A8436A"></i><em>1 h 45 min</em></span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="organigrama">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Brigada</span><h2>Organigrama de trabajo</h2><p>Puestos y responsables. Toca un nombre para ir a su ficha.</p></div>
+    <div class="org">
+      <div class="org-top"><div class="org-box chef"><small>Chef</small><b>Benjamín Salazar</b><span>Dirige la producción y aprueba cada salida.</span></div></div>
+      <span class="org-v"></span>
+      <div class="org-top"><div class="org-box sub"><small>Subchef</small><b>Claudia Gutierrez</b><span>Coordina los cuartos, tiempos y control de calidad.</span></div></div>
+      <span class="org-v"></span>
+      <div class="org-cols"><div class="org-col">
+      <span class="org-link"></span>
+      <div class="org-room" style="background:#D4EAFA;color:#2F6FA8"><span class="ico">❄️</span><b>Cuarto frío</b><small>Ensaladas, aderezos y montajes en frío.</small></div>
+      <div class="org-members"><a class="member" href="#caprese"><span class="avatar" style="background:#D4EAFA;color:#2F6FA8">MC</span><span><b>Mixsi Cona</b><small>🍅 Ensalada Caprese con limoneta</small><small class="t">⏱ 1 h 15 min</small></span></a><a class="member" href="#coleslaw"><span class="avatar" style="background:#D4EAFA;color:#2F6FA8">JG</span><span><b>Javiera Gonzalez</b><small>🥗 Ensalada Coleslaw con pollo apanado</small><small class="t">⏱ 1 h 30 min</small></span></a></div>
+    </div><div class="org-col">
+      <span class="org-link"></span>
+      <div class="org-room" style="background:#FFDCCB;color:#B2502C"><span class="ico">🔥</span><b>Cuarto caliente</b><small>Fondos, guarniciones y legumbres.</small></div>
+      <div class="org-members"><a class="member" href="#salmon"><span class="avatar" style="background:#FFDCCB;color:#B2502C">TP</span><span><b>Tomás Palma</b><small>🐟 Salmón a la plancha</small><small class="t">⏱ 1 h 15 min</small></span></a><a class="member" href="#pure"><span class="avatar" style="background:#FFDCCB;color:#B2502C">MH</span><span><b>Marco Heller</b><small>🥣 Puré de coliflor al coñac</small><small class="t">⏱ 1 h 20 min</small></span></a><a class="member" href="#lentejas"><span class="avatar" style="background:#FFDCCB;color:#B2502C">AS</span><span><b>Alejandro Segovia</b><small>🍲 Lentejas con chorizo español</small><small class="t">⏱ 1 h 50 min</small></span></a></div>
+    </div><div class="org-col">
+      <span class="org-link"></span>
+      <div class="org-room" style="background:#FBDDE4;color:#A8436A"><span class="ico">🧁</span><b>Pastelería</b><small>Panadería y postres.</small></div>
+      <div class="org-members"><a class="member" href="#pan"><span class="avatar" style="background:#FBDDE4;color:#A8436A">PP</span><span><b>Pía Pascal</b><small>🥖 Pan saborizado de tomate, ajo y orégano</small><small class="t">⏱ 2 h 10 min</small></span></a><a class="member" href="#mousse"><span class="avatar" style="background:#FBDDE4;color:#A8436A">MR</span><span><b>Martín Rodríguez</b><small>🍓 Mousse de frutilla con cobertura de chocolate</small><small class="t">⏱ 2 h 35 min</small></span></a><a class="member" href="#muffin"><span class="avatar" style="background:#FBDDE4;color:#A8436A">MC</span><span><b>Maite Campos</b><small>🧁 Muffin con frosting de queso crema</small><small class="t">⏱ 1 h 45 min</small></span></a></div>
+    </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Menú</span><h2>Lo que sale de la cocina</h2></div>
+    <div class="courses"><div class="course"><small>Entradas frías</small><a href="#caprese"><span>🍅</span>Ensalada Caprese con limoneta</a><a href="#coleslaw"><span>🥗</span>Ensalada Coleslaw con pollo apanado</a></div><div class="course"><small>Plato de fondo</small><a href="#salmon"><span>🐟</span>Salmón a la plancha</a><a href="#pure"><span>🥣</span>Puré de coliflor al coñac</a></div><div class="course"><small>Legumbre</small><a href="#lentejas"><span>🍲</span>Lentejas con chorizo español</a></div><div class="course"><small>Panadería</small><a href="#pan"><span>🥖</span>Pan saborizado de tomate, ajo y orégano</a></div><div class="course"><small>Postres</small><a href="#mousse"><span>🍓</span>Mousse de frutilla con cobertura de chocolate</a><a href="#muffin"><span>🧁</span>Muffin con frosting de queso crema</a></div></div>
+  </div>
+</section>
+
+<section class="section" id="recetas">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Fichas técnicas</span><h2>Recetas de la brigada</h2>
+      <p>Cada ficha indica quién la prepara, cuánto tiempo tiene y qué productos necesita. Marca los pasos a medida que avanzas.</p></div>
+    <div class="tabs"><button class="tab on" data-f="todos">Todas</button><button class="tab" data-f="frio" style="--fg:#2F6FA8;--bg:#D4EAFA">❄️ Cuarto frío</button><button class="tab" data-f="caliente" style="--fg:#B2502C;--bg:#FFDCCB">🔥 Cuarto caliente</button><button class="tab" data-f="pasteleria" style="--fg:#A8436A;--bg:#FBDDE4">🧁 Pastelería</button></div>
+    
+<article class="ficha" id="caprese" data-cuarto="frio" style="--bg:#D4EAFA;--fg:#2F6FA8">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Insalata%20Caprese%20%28from%20Poznan%29.JPG?width=900" alt="Ensalada Caprese con limoneta (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🍅'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Insalata_Caprese_%28from_Poznan%29.JPG" target="_blank" rel="noopener">📷 Imagen referencial: Wikimedia Commons · MOs810</a></div>
+    <div class="f-info">
+      <span class="badge">❄️ Cuarto frío</span>
+      <h3>Ensalada Caprese con limoneta</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Ensalada Caprese de tomate, queso y albahaca, acompañada de limoneta.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Ensalada de tomates, queso fresco y aceite de albahaca, con dressing limoneta.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Mixsi Cona</b></div>
+        <div><small>Categoría</small><b>Entrada fría · Ensalada</b></div>
+        <div><small>Rendimiento</small><b>20 PAX</b><em>ficha original: 4 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>1 h 15 min</b><em>65 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 20 PAX</h4>
+      <p class="muted small"><b>A</b> Ensalada · <b>B</b> Limoneta</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Ensalada">A</th><th title="Limoneta">B</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="5">Verduras y frutas</td></tr><tr><td>Tomates</td><td class="um">g</td><td class="num">3.000</td><td class="num"></td><td class="num tot">3.000</td></tr><tr><td>Albahaca</td><td class="um">g</td><td class="num">250</td><td class="num"></td><td class="num tot">250</td></tr><tr><td>Limón (jugo)</td><td class="um">cc</td><td class="num"></td><td class="num">150</td><td class="num tot">150</td></tr><tr class="grp"><td colspan="5">Abarrotes</td></tr><tr><td>Aceite maravilla</td><td class="um">cc</td><td class="num">500</td><td class="num">500</td><td class="num tot">1.000</td></tr><tr><td>Sal</td><td class="um">g</td><td class="num">5</td><td class="num">5</td><td class="num tot">10</td></tr><tr><td>Pimienta blanca molida</td><td class="um">g</td><td class="num"></td><td class="num">5</td><td class="num tot">5</td></tr><tr class="grp"><td colspan="5">Ovolácteos</td></tr><tr><td>Queso fresco</td><td class="um">g</td><td class="num">1.500</td><td class="num"></td><td class="num tot">1.500</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>MEP y desinfección</span><b>15 min</b></li><li><span>Mondar y cortar tomates</span><b>25 min</b></li><li><span>Queso y aceite de albahaca</span><b>10 min</b></li><li><span>Limoneta</span><b>5 min</b></li><li><span>Montaje</span><b>10 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>1 h 15 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Ensalada</h4><ol><li><label><input type="checkbox"><span>Desinfectar los vegetales con desinfectante alimentario según la indicación del fabricante.</span></label></li><li><label><input type="checkbox"><span>Mondar los tomates, cortarlos en gajos y reservar.</span></label></li><li><label><input type="checkbox"><span>Cortar el queso fresco en parmentier y reservar.</span></label></li><li><label><input type="checkbox"><span>Deshojar la albahaca y licuarla con el aceite hasta obtener una mezcla homogénea; reservar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Limoneta</h4><ol><li><label><input type="checkbox"><span>Agregar el jugo de limón al aceite y mezclar enérgicamente.</span></label></li><li><label><input type="checkbox"><span>Condimentar con sal y pimienta; reservar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">C</span>Montaje</h4><ol><li><label><input type="checkbox"><span>En una GN o plaqué disponer los tomates con el queso en forma decorativa.</span></label></li><li><label><input type="checkbox"><span>Aliñar con la limoneta y decorar con el aceite de albahaca.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>Ficha original para 4 PAX, escalada ×5.</li><li>El proceso decía “quesillo”; se usa queso fresco, como indica la lista de productos.</li><li>Se completó el final del montaje: “decorar con el aceite de albahaca”.</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="coleslaw" data-cuarto="frio" style="--bg:#D4EAFA;--fg:#2F6FA8">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bowl%27o%27Coleslaw%20modified.jpg?width=900" alt="Ensalada Coleslaw con pollo apanado (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🥗'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg" target="_blank" rel="noopener">📷 Imagen referencial (aproximada): Wikimedia Commons · Stu Spivack</a></div>
+    <div class="f-info">
+      <span class="badge">❄️ Cuarto frío</span>
+      <h3>Ensalada Coleslaw con pollo apanado</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Ensalada de repollo blanco y morado con zanahoria, dressing de mostaza y mayonesa, y pollo apanado.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Ensalada Coleslaw con proteína apanada a la inglesa y frita.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Javiera Gonzalez</b></div>
+        <div><small>Categoría</small><b>Entrada fría · Ensalada</b></div>
+        <div><small>Rendimiento</small><b>20 PAX</b><em>ficha original: 20 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>1 h 30 min</b><em>80 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 20 PAX</h4>
+      <p class="muted small"><b>A</b> Pollo apanado · <b>B</b> Vegetales · <b>C</b> Dressing</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Pollo apanado">A</th><th title="Vegetales">B</th><th title="Dressing">C</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="6">Proteínas</td></tr><tr><td>Pechuga de pollo</td><td class="um">u</td><td class="num">1</td><td class="num"></td><td class="num"></td><td class="num tot">1</td></tr><tr class="grp"><td colspan="6">Abarrotes</td></tr><tr><td>Harina</td><td class="um">g</td><td class="num">200</td><td class="num"></td><td class="num"></td><td class="num tot">200</td></tr><tr><td>Panko</td><td class="um">g</td><td class="num">200</td><td class="num"></td><td class="num"></td><td class="num tot">200</td></tr><tr><td>Aceite</td><td class="um">cc</td><td class="num">1.000</td><td class="num"></td><td class="num">50</td><td class="num tot">1.050</td></tr><tr><td>Mayonesa</td><td class="um">g</td><td class="num"></td><td class="num"></td><td class="num">200</td><td class="num tot">200</td></tr><tr><td>Mostaza dijon</td><td class="um">g</td><td class="num"></td><td class="num"></td><td class="num">50</td><td class="num tot">50</td></tr><tr><td>Azúcar</td><td class="um">g</td><td class="num"></td><td class="num"></td><td class="num">50</td><td class="num tot">50</td></tr><tr class="grp"><td colspan="6">Ovolácteos</td></tr><tr><td>Huevos</td><td class="um">u</td><td class="num">2</td><td class="num"></td><td class="num"></td><td class="num tot">2</td></tr><tr class="grp"><td colspan="6">Vegetales</td></tr><tr><td>Repollo</td><td class="um">g</td><td class="num"></td><td class="num">500</td><td class="num"></td><td class="num tot">500</td></tr><tr><td>Repollo morado</td><td class="um">g</td><td class="num"></td><td class="num">500</td><td class="num"></td><td class="num tot">500</td></tr><tr><td>Zanahoria</td><td class="um">g</td><td class="num"></td><td class="num">500</td><td class="num"></td><td class="num tot">500</td></tr><tr><td>Limón (jugo)</td><td class="um">cc</td><td class="num"></td><td class="num"></td><td class="num">50</td><td class="num tot">50</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>MEP y corte de vegetales</span><b>20 min</b></li><li><span>Apanado</span><b>20 min</b></li><li><span>Fritura</span><b>20 min</b></li><li><span>Dressing</span><b>10 min</b></li><li><span>Montaje</span><b>10 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>1 h 30 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Pollo apanado</h4><ol><li><label><input type="checkbox"><span>Cortar la pechuga de pollo en cubos.</span></label></li><li><label><input type="checkbox"><span>Apanar a la inglesa: harina, huevo batido y panko.</span></label></li><li><label><input type="checkbox"><span>Freír hasta que estén bien dorados (fritura coordinada con el cuarto caliente).</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Vegetales</h4><ol><li><label><input type="checkbox"><span>Cortar los vegetales con mandolina; de no tenerla, cortar en juliana.</span></label></li></ol></div><div class="stage"><h4><span class="lt">C</span>Dressing</h4><ol><li><label><input type="checkbox"><span>Incorporar todos los ingredientes en vaso para minipimer y mixear hasta lograr la textura deseada.</span></label></li><li><label><input type="checkbox"><span>Incorporar al resto de las preparaciones formando la ensalada.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>La ficha indica 1 pechuga de pollo para 20 PAX: revisar la cantidad con el chef antes de hacer el pedido.</li><li>La fritura se realiza en el cuarto caliente; coordinar el uso de la freidora.</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="salmon" data-cuarto="caliente" style="--bg:#FFDCCB;--fg:#B2502C">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/SalmonFillet.jpg?width=900" alt="Salmón a la plancha (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🐟'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:SalmonFillet.jpg" target="_blank" rel="noopener">📷 Imagen referencial: Wikimedia Commons · NjoyHarmony</a></div>
+    <div class="f-info">
+      <span class="badge">🔥 Cuarto caliente</span>
+      <h3>Salmón a la plancha</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Filete de salmón a la plancha.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Filete de salmón cocinado a la plancha, sellado por el lado de la piel.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Tomás Palma</b></div>
+        <div><small>Categoría</small><b>Plato principal</b></div>
+        <div><small>Rendimiento</small><b>20 PAX</b><em>ficha original: 14 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>1 h 15 min</b><em>65 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 20 PAX</h4>
+      <p class="muted small"><b>A</b> Salmón</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Salmón">A</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="4">Abarrotes</td></tr><tr><td>Sal</td><td class="um">g</td><td class="num">29</td><td class="num tot">29</td></tr><tr><td>Pimienta</td><td class="um">g</td><td class="num">7</td><td class="num tot">7</td></tr><tr class="grp"><td colspan="4">Proteínas</td></tr><tr><td>Salmón fileteado con piel</td><td class="um">g</td><td class="num">2.400</td><td class="num tot">2.400</td></tr><tr class="grp"><td colspan="4">Ovolácteos</td></tr><tr><td>Mantequilla</td><td class="um">g</td><td class="num">100</td><td class="num tot">100</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>Limpieza y porcionado</span><b>25 min</b></li><li><span>Cocción por tandas</span><b>30 min</b></li><li><span>Montaje</span><b>10 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>1 h 15 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Salmón</h4><ol><li><label><input type="checkbox"><span>Limpiar el salmón de espinas y escamas, conservando la piel.</span></label></li><li><label><input type="checkbox"><span>Porcionar en piezas de 120 g.</span></label></li><li><label><input type="checkbox"><span>Calentar la mantequilla en un sartén a fuego fuerte y colocar el salmón por el lado de la piel; bajar a fuego medio y dejar cocinar.</span></label></li><li><label><input type="checkbox"><span>Dar vuelta y cocinar 30 segundos solo para dorar la carne; retirar del fuego y rectificar sal.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Montaje</h4><ol><li><label><input type="checkbox"><span>Disponer en GN o servir directo en plato.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>Ficha original para 14 PAX, escalada a 20 (×1,43): 20 porciones de 120 g.</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="pure" data-cuarto="caliente" style="--bg:#FFDCCB;--fg:#B2502C">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cauliflower%20puree.jpg?width=900" alt="Puré de coliflor al coñac (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🥣'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Cauliflower_puree.jpg" target="_blank" rel="noopener">📷 Imagen referencial: Wikimedia Commons · Avlxyz</a></div>
+    <div class="f-info">
+      <span class="badge">🔥 Cuarto caliente</span>
+      <h3>Puré de coliflor al coñac</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Puré cremoso de coliflor dorada con un toque de coñac.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Puré elaborado a base de coliflor rallada, sofreída en mantequilla, desglasada con coñac y procesada hasta lograr textura lisa.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Marco Heller</b></div>
+        <div><small>Categoría</small><b>Guarnición / acompañamiento</b></div>
+        <div><small>Rendimiento</small><b>20 PAX</b><em>ficha original: 20 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>1 h 20 min</b><em>70 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 20 PAX</h4>
+      <p class="muted small"><b>A</b> Puré de coliflor</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Puré de coliflor">A</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="4">Abarrotes</td></tr><tr><td>Coñac</td><td class="um">cc</td><td class="num">250</td><td class="num tot">250</td></tr><tr><td>Sal fina</td><td class="um">g</td><td class="num">15</td><td class="num tot">15</td></tr><tr><td>Pimienta blanca</td><td class="um">g</td><td class="num">10</td><td class="num tot">10</td></tr><tr class="grp"><td colspan="4">Verduras y lácteos</td></tr><tr><td>Coliflor</td><td class="um">g</td><td class="num">3.000</td><td class="num tot">3.000</td></tr><tr><td>Mantequilla</td><td class="um">g</td><td class="num">400</td><td class="num tot">400</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>Lavado y rallado</span><b>25 min</b></li><li><span>Sofrito</span><b>20 min</b></li><li><span>Desglasado</span><b>10 min</b></li><li><span>Procesado y sazón</span><b>10 min</b></li><li><span>Montaje</span><b>5 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>1 h 20 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Puré de coliflor</h4><ol><li><label><input type="checkbox"><span>Lavar y sanitizar la coliflor, separar los floretes y rallar por el lado grueso.</span></label></li><li><label><input type="checkbox"><span>Derretir la mantequilla en una olla a fuego medio, cuidando que no se queme.</span></label></li><li><label><input type="checkbox"><span>Agregar la coliflor rallada y sofreír hasta dorar ligeramente.</span></label></li><li><label><input type="checkbox"><span>Desglasar con el coñac, raspar el fondo con cuchara de madera para soltar lo dorado y dejar evaporar el alcohol.</span></label></li><li><label><input type="checkbox"><span>Procesar con minipimer o juguera hasta obtener una pasta lisa y homogénea.</span></label></li><li><label><input type="checkbox"><span>Rectificar sazón con sal y pimienta.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Montaje</h4><ol><li><label><input type="checkbox"><span>Mantener caliente a baño María.</span></label></li><li><label><input type="checkbox"><span>Disponer en budinera GN o servir directo al plato como acompañamiento caliente.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>Acompaña al salmón: coordinar los tiempos de salida con Tomás.</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="lentejas" data-cuarto="caliente" style="--bg:#FFDCCB;--fg:#B2502C">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Quick%20Lentils%20with%20Chorizo%20%287017166123%29.jpg?width=900" alt="Lentejas con chorizo español (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🍲'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Quick_Lentils_with_Chorizo_%287017166123%29.jpg" target="_blank" rel="noopener">📷 Imagen referencial: Wikimedia Commons</a></div>
+    <div class="f-info">
+      <span class="badge">🔥 Cuarto caliente</span>
+      <h3>Lentejas con chorizo español</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Legumbres acompañadas de chorizo español.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Guiso de legumbres con arroz, zapallo y sofrito, acompañado de proteína.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Alejandro Segovia</b></div>
+        <div><small>Categoría</small><b>Plato principal · Legumbre</b></div>
+        <div><small>Rendimiento</small><b>20 PAX</b><em>ficha original: 12 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>1 h 50 min</b><em>100 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 20 PAX</h4>
+      <p class="muted small"><b>A</b> Lentejas · <b>B</b> Chorizo</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Lentejas">A</th><th title="Chorizo">B</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="5">Abarrotes</td></tr><tr><td>Lentejas</td><td class="um">g</td><td class="num">1.170</td><td class="num"></td><td class="num tot">1.170</td></tr><tr><td>Arroz</td><td class="um">g</td><td class="num">670</td><td class="num"></td><td class="num tot">670</td></tr><tr><td>Sal</td><td class="um">g</td><td class="num">12</td><td class="num"></td><td class="num tot">12</td></tr><tr><td>Orégano</td><td class="um">g</td><td class="num">5</td><td class="num"></td><td class="num tot">5</td></tr><tr><td>Ají color</td><td class="um">g</td><td class="num">3,5</td><td class="num"></td><td class="num tot">3,5</td></tr><tr><td>Aceite vegetal</td><td class="um">cc</td><td class="num">25</td><td class="num"></td><td class="num tot">25</td></tr><tr><td>Pimienta negra</td><td class="um">g</td><td class="num">5</td><td class="num"></td><td class="num tot">5</td></tr><tr class="grp"><td colspan="5">Verduras</td></tr><tr><td>Zapallo</td><td class="um">g</td><td class="num">1.170</td><td class="num"></td><td class="num tot">1.170</td></tr><tr><td>Cebolla</td><td class="um">g</td><td class="num">670</td><td class="num"></td><td class="num tot">670</td></tr><tr><td>Zanahoria</td><td class="um">g</td><td class="num">415</td><td class="num"></td><td class="num tot">415</td></tr><tr><td>Ajo (diente)</td><td class="um">u</td><td class="num">5</td><td class="num"></td><td class="num tot">5</td></tr><tr><td>Pimiento rojo</td><td class="um">g</td><td class="num">415</td><td class="num"></td><td class="num tot">415</td></tr><tr><td>Perejil</td><td class="um">g</td><td class="num">17</td><td class="num"></td><td class="num tot">17</td></tr><tr class="grp"><td colspan="5">Embutido</td></tr><tr><td>Chorizo español</td><td class="um">g</td><td class="num"></td><td class="num">1.330</td><td class="num tot">1.330</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>MEP y brunoise</span><b>20 min</b></li><li><span>Cocción de lentejas</span><b>40 min</b></li><li><span>Sofrito, zapallo y arroz</span><b>20 min</b></li><li><span>Chorizo</span><b>10 min</b></li><li><span>Montaje</span><b>10 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>1 h 50 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Lentejas</h4><ol><li><label><input type="checkbox"><span>Desinfectar los vegetales.</span></label></li><li><label><input type="checkbox"><span>Lavar las lentejas remojadas y poner a cocer partiendo en agua fría.</span></label></li><li><label><input type="checkbox"><span>Calentar el aceite, agregar las verduras cortadas en brunoise, sudar y condimentar.</span></label></li><li><label><input type="checkbox"><span>Agregar el sofrito a las lentejas junto con el zapallo en cubos.</span></label></li><li><label><input type="checkbox"><span>Añadir el arroz a la cocción hasta que esté cocido.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Chorizo</h4><ol><li><label><input type="checkbox"><span>Cortar el chorizo en rondelas y saltear hasta dorar.</span></label></li><li><label><input type="checkbox"><span>Agregar al final de la preparación.</span></label></li></ol></div><div class="stage"><h4><span class="lt">C</span>Montaje</h4><ol><li><label><input type="checkbox"><span>Disponer en GN a baño María o servir directo al plato.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>Ficha original para 12 PAX, escalada a 20 (×1,67).</li><li>Las lentejas deben quedar remojadas con anticipación (idealmente la noche anterior).</li><li>La ficha no indica categoría; se considera plato principal. “Aceite de” venía incompleto: se usa aceite vegetal.</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="pan" data-cuarto="pasteleria" style="--bg:#FBDDE4;--fg:#A8436A">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Organic%20bread%20rolls.jpg?width=900" alt="Pan saborizado de tomate, ajo y orégano (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🥖'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Organic_bread_rolls.jpg" target="_blank" rel="noopener">📷 Imagen referencial (aproximada): Wikimedia Commons · Hans Hillewaert</a></div>
+    <div class="f-info">
+      <span class="badge">🧁 Pastelería</span>
+      <h3>Pan saborizado de tomate, ajo y orégano</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Pan artesanal de sabor intenso y aroma mediterráneo, ideal para acompañar comidas, tablas y preparaciones saladas.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Masa fermentada de harina de trigo, tomate triturado, ajo y orégano: amasado, fermentación, división, formado y horneado.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Pía Pascal</b></div>
+        <div><small>Categoría</small><b>Panadería</b></div>
+        <div><small>Rendimiento</small><b>20 unidades</b><em>ficha original: 14 unidades</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>2 h 10 min</b><em>120 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 20 unidades</h4>
+      <p class="muted small"><b>A</b> Masa</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Masa">A</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="4">Masa</td></tr><tr><td>Harina de trigo</td><td class="um">g</td><td class="num">1.430</td><td class="num tot">1.430</td></tr><tr><td>Agua tibia</td><td class="um">ml</td><td class="num">790</td><td class="num tot">790</td></tr><tr><td>Tomate triturado</td><td class="um">g</td><td class="num">215</td><td class="num tot">215</td></tr><tr><td>Ajo picado</td><td class="um">g</td><td class="num">29</td><td class="num tot">29</td></tr><tr><td>Orégano seco</td><td class="um">g</td><td class="num">21</td><td class="num tot">21</td></tr><tr><td>Levadura seca</td><td class="um">g</td><td class="num">21</td><td class="num tot">21</td></tr><tr><td>Aceite de oliva</td><td class="um">ml</td><td class="num">71</td><td class="num tot">71</td></tr><tr><td>Azúcar</td><td class="um">g</td><td class="num">29</td><td class="num tot">29</td></tr><tr><td>Sal</td><td class="um">g</td><td class="num">29</td><td class="num tot">29</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>MEP y activar levadura</span><b>10 min</b></li><li><span>Amasado</span><b>15 min</b></li><li><span>Primera fermentación</span><b>45 min</b></li><li><span>División y formado</span><b>10 min</b></li><li><span>Segunda fermentación</span><b>15 min</b></li><li><span>Horneado</span><b>20 min</b></li><li><span>Enfriado</span><b>5 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>2 h 10 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">★</span>Mise en place</h4><ol><li><label><input type="checkbox"><span>Pesar todos los ingredientes, picar finamente el ajo y disponer los utensilios.</span></label></li><li><label><input type="checkbox"><span>Disolver la levadura y el azúcar en el agua tibia; reposar 10 minutos.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Elaboración de la masa</h4><ol><li><label><input type="checkbox"><span>Mezclar la harina con la sal, el orégano, el ajo y el tomate triturado.</span></label></li><li><label><input type="checkbox"><span>Incorporar la levadura activada y el aceite de oliva.</span></label></li><li><label><input type="checkbox"><span>Amasar 10 a 15 minutos hasta obtener una masa homogénea, suave y ligeramente elástica.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Fermentación y formado</h4><ol><li><label><input type="checkbox"><span>Cubrir la masa y fermentar unos 45 minutos en un lugar tibio, hasta que casi duplique su volumen.</span></label></li><li><label><input type="checkbox"><span>Desgasificar suavemente, dividir en 20 porciones iguales (aprox. 130 g) y formar los panes.</span></label></li><li><label><input type="checkbox"><span>Disponer en bandeja preparada y fermentar nuevamente 15 minutos.</span></label></li></ol></div><div class="stage"><h4><span class="lt">C</span>Cocción y terminación</h4><ol><li><label><input type="checkbox"><span>Precalentar el horno a 180–190 °C.</span></label></li><li><label><input type="checkbox"><span>Hornear unos 20 minutos, hasta que estén dorados y cocidos (los panes de 130 g se cuecen antes que una pieza grande).</span></label></li><li><label><input type="checkbox"><span>Retirar y dejar entibiar 5 minutos sobre rejilla antes de servir.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>Ficha original para 14 unidades, escalada a 20 (×1,43). Puesto de trabajo: mesón de panadería y horno.</li><li>Tiempo ajustado a 2 h 10 min (2 h de trabajo + 10 min de margen). Para lograrlo se acortan las fermentaciones: mantener la masa en un lugar tibio (aprox. 27 °C) y, si es necesario, usar agua tibia y no fría.</li><li>La ficha original indicaba 60 a 90 min de primera fermentación, 20 a 30 min de segunda y 25 a 35 min de horneado.</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="mousse" data-cuarto="pasteleria" style="--bg:#FBDDE4;--fg:#A8436A">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Andronico%27s%20Strawberry%20Mousse%20%2823406904736%29.jpg?width=900" alt="Mousse de frutilla con cobertura de chocolate (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🍓'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Andronico%27s_Strawberry_Mousse_%2823406904736%29.jpg" target="_blank" rel="noopener">📷 Imagen referencial: Wikimedia Commons</a></div>
+    <div class="f-info">
+      <span class="badge">🧁 Pastelería</span>
+      <h3>Mousse de frutilla con cobertura de chocolate</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Postre frío, suave y cremoso, con sabor a frutilla y una fina capa de chocolate.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Preparación refrigerada que combina fruta natural, crema batida y gelatina para lograr una textura aireada y firme.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Martín Rodríguez</b></div>
+        <div><small>Categoría</small><b>Postre</b></div>
+        <div><small>Rendimiento</small><b>12 PAX</b><em>ficha original: 6 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>2 h 35 min</b><em>145 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 12 PAX</h4>
+      <p class="muted small"><b>A</b> Mousse de frutilla · <b>B</b> Incorporación de la crema · <b>C</b> Cobertura y montaje</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Mousse de frutilla">A</th><th title="Incorporación de la crema">B</th><th title="Cobertura y montaje">C</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="6">Lácteos y otros</td></tr><tr><td>Frutillas</td><td class="um">g</td><td class="num">430</td><td class="num"></td><td class="num"></td><td class="num tot">430</td></tr><tr><td>Gelatina sin sabor</td><td class="um">g</td><td class="num">8</td><td class="num"></td><td class="num"></td><td class="num tot">8</td></tr><tr><td>Azúcar</td><td class="um">g</td><td class="num">c/n</td><td class="num"></td><td class="num"></td><td class="num tot">c/n</td></tr><tr><td>Jugo de limón</td><td class="um">cc</td><td class="num">c/n</td><td class="num"></td><td class="num"></td><td class="num tot">c/n</td></tr><tr><td>Crema para batir</td><td class="um">g</td><td class="num"></td><td class="num">500</td><td class="num"></td><td class="num tot">500</td></tr><tr><td>Chocolate para derretir</td><td class="um">g</td><td class="num"></td><td class="num"></td><td class="num">200</td><td class="num tot">200</td></tr><tr class="grp"><td colspan="6">Material de montaje</td></tr><tr><td>Moldes individuales</td><td class="um">u</td><td class="num"></td><td class="num"></td><td class="num">12</td><td class="num tot">12</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>Puré de frutilla</span><b>15 min</b></li><li><span>Gelatina</span><b>10 min</b></li><li><span>Crema e incorporación</span><b>15 min</b></li><li><span>Moldeado</span><b>10 min</b></li><li><span>Refrigeración</span><b>60 min</b></li><li><span>Cobertura</span><b>15 min</b></li><li><span>Refrigeración final</span><b>20 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>2 h 35 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">★</span>Mise en place</h4><ol><li><label><input type="checkbox"><span>Lavar y limpiar las frutillas; triturarlas hasta obtener un puré y agregar el azúcar y el jugo de limón.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Mousse de frutilla</h4><ol><li><label><input type="checkbox"><span>Hidratar la gelatina sin sabor en agua fría (cantidad necesaria).</span></label></li><li><label><input type="checkbox"><span>Disolverla suavemente sin hervir y mezclarla con el puré de frutilla.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Incorporación de la crema</h4><ol><li><label><input type="checkbox"><span>Batir la crema hasta consistencia semibatida.</span></label></li><li><label><input type="checkbox"><span>Incorporar el puré de frutilla con movimientos envolventes hasta obtener una mezcla homogénea.</span></label></li></ol></div><div class="stage"><h4><span class="lt">C</span>Cobertura y montaje</h4><ol><li><label><input type="checkbox"><span>Distribuir la mousse en 12 moldes individuales y refrigerar hasta que esté firme.</span></label></li><li><label><input type="checkbox"><span>Derretir el chocolate, dejarlo entibiar y cubrir cada mousse con una capa fina.</span></label></li><li><label><input type="checkbox"><span>Refrigerar nuevamente hasta que el chocolate solidifique.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>Ficha original para 6 PAX, escalada a 12 (×2).</li><li>La crema venía con 170 g (A) y 250 g (B) y total 170 g: se usó 250 g en la etapa de batido. Confirmar con el chef.</li><li>El azúcar y el jugo de limón aparecen en el proceso pero no tienen cantidad: definir con el chef (c/n).</li></ul></div>
+    </div>
+  </div>
+</article>
+<article class="ficha" id="muffin" data-cuarto="pasteleria" style="--bg:#FBDDE4;--fg:#A8436A">
+  <header class="f-head">
+    <div class="f-img"><img class="f-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20Spice%20cupcakes%20with%20Spicy%20cream%20cheese%20frosting.jpg?width=900" alt="Muffin con frosting de queso crema (imagen referencial)" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph f-photo',textContent:'🧁'}))"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Coconut_Spice_cupcakes_with_Spicy_cream_cheese_frosting.jpg" target="_blank" rel="noopener">📷 Imagen referencial (aproximada): Wikimedia Commons · Kristin Ausk</a></div>
+    <div class="f-info">
+      <span class="badge">🧁 Pastelería</span>
+      <h3>Muffin con frosting de queso crema</h3>
+      <p class="arg"><b>Argumentación comercial:</b> Muffin de vainilla con frosting de queso crema.</p>
+      <p class="arg"><b>Argumentación técnica:</b> Queque individual con topping de queso crema, menta y marrasquino.</p>
+      <div class="facts">
+        <div><small>Responsable</small><b>Maite Campos</b></div>
+        <div><small>Categoría</small><b>Postre</b></div>
+        <div><small>Rendimiento</small><b>12 PAX</b><em>ficha original: 12 PAX</em></div>
+        <div class="time"><small>Tiempo estimado</small><b>1 h 45 min</b><em>95 min + 10 min de margen</em></div>
+      </div>
+    </div>
+  </header>
+  <div class="f-body">
+    <div class="f-ing">
+      <h4>Productos para 12 PAX</h4>
+      <p class="muted small"><b>A</b> Muffins de vainilla · <b>B</b> Frosting · <b>C</b> Decoración</p>
+      <div class="tbl"><table><thead><tr><th>Producto</th><th>U/M</th><th title="Muffins de vainilla">A</th><th title="Frosting">B</th><th title="Decoración">C</th><th>Total</th></tr></thead><tbody><tr class="grp"><td colspan="6">Abarrotes</td></tr><tr><td>Premezcla muffin Selecta</td><td class="um">g</td><td class="num">380</td><td class="num"></td><td class="num"></td><td class="num tot">380</td></tr><tr><td>Agua</td><td class="um">cc</td><td class="num">100</td><td class="num"></td><td class="num"></td><td class="num tot">100</td></tr><tr><td>Aceite</td><td class="um">cc</td><td class="num">80</td><td class="num"></td><td class="num"></td><td class="num tot">80</td></tr><tr><td>Azúcar flor</td><td class="um">g</td><td class="num"></td><td class="num">250</td><td class="num"></td><td class="num tot">250</td></tr><tr><td>Esencia de vainilla</td><td class="um">cc</td><td class="num"></td><td class="num">10</td><td class="num"></td><td class="num tot">10</td></tr><tr class="grp"><td colspan="6">Ovolácteos</td></tr><tr><td>Huevos</td><td class="um">u</td><td class="num">3</td><td class="num"></td><td class="num"></td><td class="num tot">3</td></tr><tr><td>Mantequilla</td><td class="um">g</td><td class="num"></td><td class="num">150</td><td class="num"></td><td class="num tot">150</td></tr><tr><td>Queso crema</td><td class="um">g</td><td class="num"></td><td class="num">200</td><td class="num"></td><td class="num tot">200</td></tr><tr class="grp"><td colspan="6">Decoración</td></tr><tr><td>Hojas de menta</td><td class="um">u</td><td class="num"></td><td class="num"></td><td class="num">c/n</td><td class="num tot">c/n</td></tr><tr><td>Marrasquinos</td><td class="um">u</td><td class="num"></td><td class="num"></td><td class="num">c/n</td><td class="num tot">c/n</td></tr></tbody></table></div>
+      <div class="times"><h4>⏱ Tiempo estimado</h4><ul><li><span>MEP</span><b>10 min</b></li><li><span>Mezcla</span><b>10 min</b></li><li><span>Horneado</span><b>15 min</b></li><li><span>Enfriado</span><b>30 min</b></li><li><span>Frosting</span><b>15 min</b></li><li><span>Decoración</span><b>15 min</b></li><li class="margin"><span>Margen para imprevistos</span><b>10 min</b></li><li class="sum"><span>Total</span><b>1 h 45 min</b></li></ul></div>
+    </div>
+    <div class="f-proc">
+      <div class="proc-head"><h4>Proceso</h4><span class="prog"><i></i></span><small class="prog-txt">0 de 0 pasos</small></div>
+      <div class="stage"><h4><span class="lt">✓</span>Puesto de trabajo</h4><ol><li><label><input type="checkbox"><span>Desinfectar y limpiar el área de trabajo. Repasar platos, disponer productos y materiales de preparación, cocción y montaje. Organizar la MEP completa antes de iniciar.</span></label></li></ol></div><div class="stage"><h4><span class="lt">A</span>Muffins de vainilla</h4><ol><li><label><input type="checkbox"><span>Precalentar el horno a 180 °C.</span></label></li><li><label><input type="checkbox"><span>Preparar los muffins según la indicación del envase y hornear por 15 minutos.</span></label></li></ol></div><div class="stage"><h4><span class="lt">B</span>Frosting</h4><ol><li><label><input type="checkbox"><span>Batir la mantequilla pomada con el azúcar flor.</span></label></li><li><label><input type="checkbox"><span>Agregar la esencia de vainilla y, por último, el queso crema; batir.</span></label></li></ol></div><div class="stage"><h4><span class="lt">C</span>Decoración</h4><ol><li><label><input type="checkbox"><span>Con los muffins fríos, manguear el frosting con boquilla rizada.</span></label></li><li><label><input type="checkbox"><span>Agregar una hoja de menta y marrasquinos.</span></label></li><li><label><input type="checkbox"><span>Disponer 1 unidad en plato de postre.</span></label></li></ol></div>
+      <div class="notes"><h4>📝 Notas de la ficha</h4><ul><li>La ficha no indica rendimiento: se asume 1 envase de premezcla (380 g) = 12 muffins. Verificar con el envase.</li><li>El aceite decía 80 cc en la etapa y 75 cc en el total: se usa 80 cc.</li><li>Menta y marrasquinos sin cantidad (c/n).</li></ul></div>
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="section oido" id="oido-chef">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Compromiso</span><h2>¡Oído, chef!</h2>
+      <p>Cada integrante completa este formulario y descarga el PDF para enviarlo al chef. Con él confirmas que leíste la actividad y que estás de acuerdo con la preparación y el tiempo asignados.</p></div>
+    <form class="card form" id="oido-form" novalidate>
+      <div class="row2">
+        <label>Nombre<input id="o-nombre" list="o-lista" autocomplete="off" placeholder="Escribe tu nombre"><datalist id="o-lista"><option value="Benjamín Salazar"><option value="Claudia Gutierrez"><option value="Mixsi Cona"><option value="Javiera Gonzalez"><option value="Tomás Palma"><option value="Marco Heller"><option value="Alejandro Segovia"><option value="Pía Pascal"><option value="Martín Rodríguez"><option value="Maite Campos"></datalist><span class="err"></span></label>
+        <label>Puesto<select id="o-puesto"><option value="">Selecciona…</option><option>Chef</option><option>Subchef</option><option>Cuarto frío</option><option>Cuarto caliente</option><option>Pastelería</option></select><span class="err"></span></label>
+      </div>
+      <label>Preparación a cargo<select id="o-prep"><option value="">Selecciona…</option><option value="caprese">Ensalada Caprese con limoneta</option><option value="coleslaw">Ensalada Coleslaw con pollo apanado</option><option value="salmon">Salmón a la plancha</option><option value="pure">Puré de coliflor al coñac</option><option value="lentejas">Lentejas con chorizo español</option><option value="pan">Pan saborizado de tomate, ajo y orégano</option><option value="mousse">Mousse de frutilla con cobertura de chocolate</option><option value="muffin">Muffin con frosting de queso crema</option><option value="supervision">Supervisión general de la producción</option></select><span class="err"></span></label>
+      <div class="o-time" id="o-time" hidden></div>
+      <fieldset><legend>¿El tiempo asignado es suficiente?</legend>
+        <label class="radio"><input type="radio" name="o-ok" value="Sí"> Sí, es suficiente</label>
+        <label class="radio"><input type="radio" name="o-ok" value="No"> No, necesito más tiempo</label>
+        <span class="err"></span>
+      </fieldset>
+      <label>Observaciones <small>(opcional, obligatorio si el tiempo no es suficiente)</small><textarea id="o-obs" rows="4" placeholder="Dudas, productos faltantes, ajustes de tiempo…"></textarea><span class="err"></span></label>
+      <label class="check"><input type="checkbox" id="o-acepto"><span class="dec">Declaro haber leído la información de la actividad y la ficha técnica de mi preparación, y estoy de acuerdo con la actividad a realizar.</span><span class="err"></span></label>
+      <button class="btn" type="submit">📄 Descargar PDF “Oído Chef”</button>
+      <p class="muted small ok-msg" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p><b>👨‍🍳 Brigada de cocina</b> · Chef Benjamín Salazar · Subchef Claudia Gutierrez · Escuela de Gastronomía Duoc UC, sede San Andrés Concepción.</p>
+  <p class="small">Recetarios: <a href="https://cgutierrezpoza.github.io/Cocina/">🍳 Cocina</a> · <a href="https://cgutierrezpoza.github.io/Salsas/">🥣 Salsas</a> · <a href="https://cgutierrezpoza.github.io/panaderia/">🥖 Panadería</a> · <a href="https://cgutierrezpoza.github.io/bolleria/">🥐 Bollería</a> · <a href="https://cgutierrezpoza.github.io/casinos/">🍽️ Casinos</a> · <a href="https://cgutierrezpoza.github.io/manual/">📘 Manual</a></p>
+  <p class="small muted">Imágenes referenciales de Wikimedia Commons (licencias libres); algunas son aproximadas y se indican así en cada ficha.</p>
+</div></footer>
+<script id="datos" type="application/json">{"recetas": {"caprese": {"nombre": "Ensalada Caprese con limoneta", "cuarto": "Cuarto frío", "persona": "Mixsi Cona", "pax": 20, "unidad": "PAX", "t_base": 65, "t_total": 75, "tiempos": [["MEP y desinfección", 15], ["Mondar y cortar tomates", 25], ["Queso y aceite de albahaca", 10], ["Limoneta", 5], ["Montaje", 10]], "ing": [["Tomates", "3.000", "g"], ["Albahaca", "250", "g"], ["Limón (jugo)", "150", "cc"], ["Aceite maravilla", "1.000", "cc"], ["Sal", "10", "g"], ["Pimienta blanca molida", "5", "g"], ["Queso fresco", "1.500", "g"]]}, "coleslaw": {"nombre": "Ensalada Coleslaw con pollo apanado", "cuarto": "Cuarto frío", "persona": "Javiera Gonzalez", "pax": 20, "unidad": "PAX", "t_base": 80, "t_total": 90, "tiempos": [["MEP y corte de vegetales", 20], ["Apanado", 20], ["Fritura", 20], ["Dressing", 10], ["Montaje", 10]], "ing": [["Pechuga de pollo", "1", "u"], ["Harina", "200", "g"], ["Panko", "200", "g"], ["Aceite", "1.050", "cc"], ["Mayonesa", "200", "g"], ["Mostaza dijon", "50", "g"], ["Azúcar", "50", "g"], ["Huevos", "2", "u"], ["Repollo", "500", "g"], ["Repollo morado", "500", "g"], ["Zanahoria", "500", "g"], ["Limón (jugo)", "50", "cc"]]}, "salmon": {"nombre": "Salmón a la plancha", "cuarto": "Cuarto caliente", "persona": "Tomás Palma", "pax": 20, "unidad": "PAX", "t_base": 65, "t_total": 75, "tiempos": [["Limpieza y porcionado", 25], ["Cocción por tandas", 30], ["Montaje", 10]], "ing": [["Sal", "29", "g"], ["Pimienta", "7", "g"], ["Salmón fileteado con piel", "2.400", "g"], ["Mantequilla", "100", "g"]]}, "pure": {"nombre": "Puré de coliflor al coñac", "cuarto": "Cuarto caliente", "persona": "Marco Heller", "pax": 20, "unidad": "PAX", "t_base": 70, "t_total": 80, "tiempos": [["Lavado y rallado", 25], ["Sofrito", 20], ["Desglasado", 10], ["Procesado y sazón", 10], ["Montaje", 5]], "ing": [["Coñac", "250", "cc"], ["Sal fina", "15", "g"], ["Pimienta blanca", "10", "g"], ["Coliflor", "3.000", "g"], ["Mantequilla", "400", "g"]]}, "lentejas": {"nombre": "Lentejas con chorizo español", "cuarto": "Cuarto caliente", "persona": "Alejandro Segovia", "pax": 20, "unidad": "PAX", "t_base": 100, "t_total": 110, "tiempos": [["MEP y brunoise", 20], ["Cocción de lentejas", 40], ["Sofrito, zapallo y arroz", 20], ["Chorizo", 10], ["Montaje", 10]], "ing": [["Lentejas", "1.170", "g"], ["Arroz", "670", "g"], ["Sal", "12", "g"], ["Orégano", "5", "g"], ["Ají color", "3,5", "g"], ["Aceite vegetal", "25", "cc"], ["Pimienta negra", "5", "g"], ["Zapallo", "1.170", "g"], ["Cebolla", "670", "g"], ["Zanahoria", "415", "g"], ["Ajo (diente)", "5", "u"], ["Pimiento rojo", "415", "g"], ["Perejil", "17", "g"], ["Chorizo español", "1.330", "g"]]}, "pan": {"nombre": "Pan saborizado de tomate, ajo y orégano", "cuarto": "Pastelería", "persona": "Pía Pascal", "pax": 20, "unidad": "unidades", "t_base": 120, "t_total": 130, "tiempos": [["MEP y activar levadura", 10], ["Amasado", 15], ["Primera fermentación", 45], ["División y formado", 10], ["Segunda fermentación", 15], ["Horneado", 20], ["Enfriado", 5]], "ing": [["Harina de trigo", "1.430", "g"], ["Agua tibia", "790", "ml"], ["Tomate triturado", "215", "g"], ["Ajo picado", "29", "g"], ["Orégano seco", "21", "g"], ["Levadura seca", "21", "g"], ["Aceite de oliva", "71", "ml"], ["Azúcar", "29", "g"], ["Sal", "29", "g"]]}, "mousse": {"nombre": "Mousse de frutilla con cobertura de chocolate", "cuarto": "Pastelería", "persona": "Martín Rodríguez", "pax": 12, "unidad": "PAX", "t_base": 145, "t_total": 155, "tiempos": [["Puré de frutilla", 15], ["Gelatina", 10], ["Crema e incorporación", 15], ["Moldeado", 10], ["Refrigeración", 60], ["Cobertura", 15], ["Refrigeración final", 20]], "ing": [["Frutillas", "430", "g"], ["Gelatina sin sabor", "8", "g"], ["Azúcar", "c/n", "g"], ["Jugo de limón", "c/n", "cc"], ["Crema para batir", "500", "g"], ["Chocolate para derretir", "200", "g"], ["Moldes individuales", "12", "u"]]}, "muffin": {"nombre": "Muffin con frosting de queso crema", "cuarto": "Pastelería", "persona": "Maite Campos", "pax": 12, "unidad": "PAX", "t_base": 95, "t_total": 105, "tiempos": [["MEP", 10], ["Mezcla", 10], ["Horneado", 15], ["Enfriado", 30], ["Frosting", 15], ["Decoración", 15]], "ing": [["Premezcla muffin Selecta", "380", "g"], ["Agua", "100", "cc"], ["Aceite", "80", "cc"], ["Azúcar flor", "250", "g"], ["Esencia de vainilla", "10", "cc"], ["Huevos", "3", "u"], ["Mantequilla", "150", "g"], ["Queso crema", "200", "g"], ["Hojas de menta", "c/n", "u"], ["Marrasquinos", "c/n", "u"]]}}, "equipo": [{"n": "Benjamín Salazar", "puesto": "Chef", "prep": "supervision"}, {"n": "Claudia Gutierrez", "puesto": "Subchef", "prep": "supervision"}, {"n": "Mixsi Cona", "puesto": "Cuarto frío", "prep": "caprese"}, {"n": "Javiera Gonzalez", "puesto": "Cuarto frío", "prep": "coleslaw"}, {"n": "Tomás Palma", "puesto": "Cuarto caliente", "prep": "salmon"}, {"n": "Marco Heller", "puesto": "Cuarto caliente", "prep": "pure"}, {"n": "Alejandro Segovia", "puesto": "Cuarto caliente", "prep": "lentejas"}, {"n": "Pía Pascal", "puesto": "Pastelería", "prep": "pan"}, {"n": "Martín Rodríguez", "puesto": "Pastelería", "prep": "mousse"}, {"n": "Maite Campos", "puesto": "Pastelería", "prep": "muffin"}]}</script>
+<script>(function () {
+  "use strict";
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var DATA = JSON.parse($("#datos").textContent);
+
+  /* Filtro por cuarto */
+  $$(".tab").forEach(function (b) {
+    b.addEventListener("click", function () {
+      $$(".tab").forEach(function (o) { o.classList.toggle("on", o === b); });
+      $$(".ficha").forEach(function (f) { f.classList.toggle("hide", b.dataset.f !== "todos" && f.dataset.cuarto !== b.dataset.f); });
+    });
+  });
+
+  /* Progreso de pasos */
+  $$(".ficha").forEach(function (f) {
+    var cbs = $$(".stage input", f), bar = $(".prog i", f), txt = $(".prog-txt", f);
+    var upd = function () {
+      var n = cbs.filter(function (c) { return c.checked; }).length;
+      bar.style.width = (cbs.length ? n / cbs.length * 100 : 0) + "%";
+      txt.textContent = n + " de " + cbs.length + " pasos";
+    };
+    cbs.forEach(function (c) { c.addEventListener("change", upd); });
+    upd();
+  });
+
+  /* ---------- Generador de PDF (sin librerías) ---------- */
+  var W = [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
+  var MAP = { "•": 149, "–": 150, "—": 151, "“": 147, "”": 148, "‘": 145, "’": 146, "…": 133, "€": 128 };
+  function code(ch) { var c = ch.charCodeAt(0); if (MAP[ch]) return MAP[ch]; if (c < 256) return c; return 63; }
+  function enc(s) {
+    var out = "";
+    for (var i = 0; i < s.length; i++) {
+      var ch = s[i], c = code(ch);
+      if (ch === "(" || ch === ")" || ch === "\\") out += "\\" + ch;
+      else if (c < 32) out += " ";
+      else out += String.fromCharCode(c);
+    }
+    return out;
+  }
+  function width(s, size, bold) {
+    var w = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = code(s[i]);
+      w += (c >= 32 && c <= 126) ? W[c - 32] : (c >= 192 && c <= 222 ? 700 : 556);
+    }
+    return w * size / 1000 * (bold ? 1.06 : 1);
+  }
+  function wrap(s, size, bold, maxw) {
+    var lines = [];
+    String(s).split(/\n/).forEach(function (par) {
+      var words = par.split(/\s+/), cur = "";
+      words.forEach(function (wd) {
+        var t = cur ? cur + " " + wd : wd;
+        if (width(t, size, bold) > maxw && cur) { lines.push(cur); cur = wd; } else cur = t;
+      });
+      lines.push(cur);
+    });
+    return lines;
+  }
+  function rgb(h) { h = h.replace("#", ""); return [0, 2, 4].map(function (i) { return (parseInt(h.substr(i, 2), 16) / 255).toFixed(3); }).join(" "); }
+
+  function PDF() {
+    this.pages = []; this.newPage();
+  }
+  PDF.prototype.newPage = function () { this.ops = []; this.pages.push(this.ops); this.y = 790; };
+  PDF.prototype.text = function (x, y, s, size, bold, color) {
+    this.ops.push("BT /" + (bold ? "F2" : "F1") + " " + size + " Tf " + rgb(color || "#3D3550") + " rg " + x.toFixed(1) + " " + y.toFixed(1) + " Td (" + enc(s) + ") Tj ET");
+  };
+  PDF.prototype.rect = function (x, y, w, h, color) { this.ops.push(rgb(color) + " rg " + [x, y, w, h].map(function (v) { return v.toFixed(1); }).join(" ") + " re f"); };
+  PDF.prototype.line = function (x1, y1, x2, y2, color, wd) { this.ops.push(rgb(color || "#C9C2D6") + " RG " + (wd || 0.8) + " w " + x1 + " " + y1 + " m " + x2 + " " + y2 + " l S"); };
+  PDF.prototype.need = function (h) { if (this.y - h < 60) { this.newPage(); } };
+  PDF.prototype.para = function (x, s, size, bold, color, maxw, lh) {
+    var self = this, ls = wrap(s, size, bold, maxw);
+    ls.forEach(function (l) { self.need(lh); self.text(x, self.y, l, size, bold, color); self.y -= lh; });
+  };
+  PDF.prototype.output = function () {
+    var objs = [], n = this.pages.length;
+    objs.push("<< /Type /Catalog /Pages 2 0 R >>");
+    var kids = []; for (var i = 0; i < n; i++) kids.push((5 + i * 2) + " 0 R");
+    objs.push("<< /Type /Pages /Kids [" + kids.join(" ") + "] /Count " + n + " >>");
+    objs.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>");
+    objs.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>");
+    this.pages.forEach(function (ops, k) {
+      var stream = ops.join("\n");
+      objs.push("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents " + (6 + k * 2) + " 0 R >>");
+      objs.push("<< /Length " + stream.length + " >>\nstream\n" + stream + "\nendstream");
+    });
+    var out = "%PDF-1.4\n%\xE2\xE3\xCF\xD3\n", offs = [];
+    objs.forEach(function (o, i) { offs.push(out.length); out += (i + 1) + " 0 obj\n" + o + "\nendobj\n"; });
+    var xref = out.length;
+    out += "xref\n0 " + (objs.length + 1) + "\n0000000000 65535 f \n";
+    offs.forEach(function (o) { out += ("0000000000" + o).slice(-10) + " 00000 n \n"; });
+    out += "trailer\n<< /Size " + (objs.length + 1) + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF";
+    var bytes = new Uint8Array(out.length);
+    for (var j = 0; j < out.length; j++) bytes[j] = out.charCodeAt(j) & 255;
+    return new Blob([bytes], { type: "application/pdf" });
+  };
+
+  function hm(m) { var h = Math.floor(m / 60), mm = m % 60; return h ? h + " h " + ("0" + mm).slice(-2) + " min" : mm + " min"; }
+
+  function crearPDF(d) {
+    var p = new PDF(), L = 50, R = 545, Wd = R - L;
+    p.rect(0, 762, 595, 80, "#CFEFE3");
+    p.text(L, 806, "¡OÍDO, CHEF!", 24, true, "#2F7F62");
+    p.text(L, 784, "Confirmación de lectura y compromiso · Producción de cocina", 11, false, "#3D3550");
+    p.text(L, 770, "Escuela de Gastronomía Duoc UC · sede San Andrés Concepción", 9, false, "#6E6680");
+    p.y = 730;
+    p.text(L, p.y, "Datos del integrante", 14, true); p.y -= 10; p.line(L, p.y, R, p.y); p.y -= 20;
+    var filas = [["Nombre", d.nombre], ["Puesto", d.puesto], ["Preparación a cargo", d.prepNombre]];
+    if (d.rec) filas.push(["Rendimiento", d.rec.pax + " " + d.rec.unidad], ["Tiempo estimado", d.rec.t_base + " min + 10 min de margen = " + hm(d.rec.t_total)]);
+    filas.push(["¿Tiempo suficiente?", d.ok], ["Fecha y hora", d.fecha]);
+    filas.forEach(function (f) {
+      var ls = wrap(f[1], 11, false, Wd - 150);
+      p.need(ls.length * 15 + 6);
+      p.text(L, p.y, f[0], 10, true, "#6E6680");
+      ls.forEach(function (l, i) { p.text(L + 150, p.y - i * 15, l, 11, i === 0 && f[0] === "Nombre", "#3D3550"); });
+      p.y -= ls.length * 15 + 6;
+    });
+    p.y -= 6;
+    p.text(L, p.y, "Observaciones", 10, true, "#6E6680"); p.y -= 16;
+    p.para(L, d.obs || "Sin observaciones.", 11, false, "#3D3550", Wd, 15);
+    p.y -= 12;
+    var decl = "Declaro haber leído la información de la actividad y la ficha técnica de mi preparación, y estoy de acuerdo con la actividad a realizar, la preparación asignada y su tiempo estimado.";
+    var dl = wrap(decl, 11, false, Wd - 30);
+    p.need(dl.length * 15 + 50);
+    var h = dl.length * 15 + 34;
+    p.rect(L, p.y - h + 14, Wd, h, "#FFF0B5");
+    p.text(L + 15, p.y - 4, "Declaración", 11, true, "#7A5B00");
+    dl.forEach(function (l, i) { p.text(L + 15, p.y - 22 - i * 15, l, 11, false, "#3D3550"); });
+    p.y -= h + 14;
+    if (d.rec) {
+      p.need(60);
+      p.text(L, p.y, "Resumen de la preparación: " + d.rec.nombre, 14, true); p.y -= 10; p.line(L, p.y, R, p.y); p.y -= 18;
+      p.text(L, p.y, "Productos para " + d.rec.pax + " " + d.rec.unidad, 10, true, "#6E6680"); p.y -= 16;
+      var half = Math.ceil(d.rec.ing.length / 2), y0 = p.y;
+      p.need(half * 14 + 10);
+      y0 = p.y;
+      d.rec.ing.forEach(function (it, i) {
+        var col = i < half ? 0 : 1, yy = y0 - (i % half) * 14, x = L + col * (Wd / 2);
+        p.text(x, yy, "• " + it[0], 10, false, "#3D3550");
+        var q = it[1] + (it[1] === "c/n" ? "" : " " + it[2]);
+        p.text(x + Wd / 2 - 20 - width(q, 10, true), yy, q, 10, true, "#3D3550");
+      });
+      p.y = y0 - half * 14 - 10;
+      p.need(20 + d.rec.tiempos.length * 14);
+      p.text(L, p.y, "Tiempos estimados", 10, true, "#6E6680"); p.y -= 16;
+      d.rec.tiempos.concat([["Margen para imprevistos", 10]]).forEach(function (t) {
+        p.text(L, p.y, "• " + t[0], 10, false); var s = t[1] + " min"; p.text(L + 260 - width(s, 10, true), p.y, s, 10, true); p.y -= 14;
+      });
+      p.text(L, p.y, "Total", 10, true); var st = hm(d.rec.t_total); p.text(L + 260 - width(st, 10, true), p.y, st, 10, true); p.y -= 20;
+    }
+    p.need(80);
+    p.y -= 30;
+    p.line(L, p.y, L + 220, p.y, "#3D3550", 0.8); p.line(R - 220, p.y, R, p.y, "#3D3550", 0.8);
+    p.text(L, p.y - 14, "Firma del integrante: " + d.nombre, 9, false, "#6E6680");
+    p.text(R - 220, p.y - 14, "Recibido: Chef Benjamín Salazar", 9, false, "#6E6680");
+    p.pages.forEach(function (ops, i) {
+      var save = p.ops; p.ops = ops;
+      p.text(L, 30, "Documento generado desde la página de la actividad · " + d.fecha + " · Página " + (i + 1) + " de " + p.pages.length, 8, false, "#9A93A8");
+      p.ops = save;
+    });
+    return p.output();
+  }
+  window.__crearPDF = crearPDF;
+
+  /* ---------- Formulario Oído Chef ---------- */
+  var form = $("#oido-form");
+  if (!form) return;
+  var fNom = $("#o-nombre"), fPue = $("#o-puesto"), fPrep = $("#o-prep"), fObs = $("#o-obs"), fAce = $("#o-acepto"), tBox = $("#o-time"), okMsg = $(".ok-msg");
+  var errOf = function (el) { return $(".err", el.closest("fieldset") || el.closest("label")); };
+  var setErr = function (el, msg) { errOf(el).textContent = msg || ""; };
+  var norm = function (s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim(); };
+  function showTime() {
+    var r = DATA.recetas[fPrep.value];
+    if (r) { tBox.hidden = false; tBox.textContent = "⏱ Tiempo asignado: " + r.t_base + " min de trabajo + 10 min de margen = " + hm(r.t_total) + " · " + r.pax + " " + r.unidad + " · Responsable según organigrama: " + r.persona; }
+    else if (fPrep.value === "supervision") { tBox.hidden = false; tBox.textContent = "Supervisión de toda la producción (tiempo total del servicio)."; }
+    else tBox.hidden = true;
+  }
+  fNom.addEventListener("input", function () {
+    setErr(fNom);
+    var m = DATA.equipo.filter(function (p) { return norm(p.n) === norm(fNom.value); })[0];
+    if (m) { fPue.value = m.puesto; fPrep.value = m.prep; showTime(); setErr(fPue); setErr(fPrep); }
+  });
+  fPue.addEventListener("change", function () { setErr(fPue); });
+  fPrep.addEventListener("change", function () { setErr(fPrep); showTime(); });
+  $$("input[name=o-ok]").forEach(function (r) { r.addEventListener("change", function () { setErr(r); setErr(fObs); }); });
+  fObs.addEventListener("input", function () { setErr(fObs); });
+  fAce.addEventListener("change", function () { setErr(fAce); });
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var ok = $("input[name=o-ok]:checked"), valid = true;
+    if (fNom.value.trim().length < 3) { setErr(fNom, "Escribe tu nombre completo."); valid = false; }
+    if (!fPue.value) { setErr(fPue, "Selecciona tu puesto."); valid = false; }
+    if (!fPrep.value) { setErr(fPrep, "Selecciona la preparación a tu cargo."); valid = false; }
+    if (!ok) { setErr($("input[name=o-ok]"), "Indica si el tiempo es suficiente."); valid = false; }
+    if (ok && ok.value === "No" && fObs.value.trim().length < 5) { setErr(fObs, "Si el tiempo no es suficiente, explica cuánto necesitas y por qué."); valid = false; }
+    if (!fAce.checked) { setErr(fAce, "Debes confirmar que leíste y estás de acuerdo."); valid = false; }
+    if (!valid) { okMsg.hidden = true; var first = $(".err:not(:empty)", form); if (first) first.closest("label, fieldset").scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+    var now = new Date();
+    var fecha = now.toLocaleDateString("es-CL", { day: "2-digit", month: "2-digit", year: "numeric" }) + " " + now.toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit" });
+    var rec = DATA.recetas[fPrep.value] || null;
+    var d = { nombre: fNom.value.trim(), puesto: fPue.value, prepNombre: fPrep.options[fPrep.selectedIndex].text, rec: rec, ok: ok.value === "Sí" ? "Sí, es suficiente" : "No, necesito más tiempo", obs: fObs.value.trim(), fecha: fecha };
+    var blob = crearPDF(d);
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "OidoChef_" + norm(d.nombre).replace(/[^a-z0-9]+/g, "_") + ".pdf";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    okMsg.hidden = false;
+    okMsg.textContent = "✅ PDF descargado. Envíalo al chef Benjamín Salazar.";
+  });
+})();
+</script>
+</body>
+</html>
